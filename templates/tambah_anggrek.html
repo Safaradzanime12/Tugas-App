@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tambah Anggrek</title>
+</head>
+<body>
+    <h2>Form Tambah Anggrek</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+        <label>Nama Anggrek</label><br>
+        <input type="text" name="nama_anggrek" required><br><br>
+
+        <label>Jenis</label><br>
+        <input type="text" name="jenis"><br><br>
+
+        <label>Interval Siram (hari)</label><br>
+        <input type="number" name="interval_siram"><br><br>
+
+        <label>Terakhir Disiram</label><br>
+        <input type="date" name="terakhir_siram"><br><br>
+
+        <label>Foto Anggrek</label><br>
+        <input type="file" name="foto" accept="image/*"><br><br>
+
+        <button type="submit">Simpan</button>
+        <a href="/" style="margin-left:10px;">
+            <button type="button">Kembali</button>
+        </a>
+    </form>
+</body>
+</html>
